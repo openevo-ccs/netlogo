@@ -149,19 +149,22 @@ applies loosely to the imitation channel's fitness consequences), but the cultur
 mechanism itself (imitation bias, norm formation) is **not** NGSS-covered content. The German
 Sachsen data below is this model's primary, better-fitting curriculum citation for that half.
 
+Saxony statements below are data prepared by FWU (project MEM), licensed CC BY-SA 4.0.
+Addresses checked against FWU's server on 2026-12-24.
+
 **Germany — Sachsen Gymnasium Biologie** (from `EvoMentor/importers/fwu_sn_fine_grained_candidates.json`;
 coverage status `fine-grained-content-staged-untagged` — **grade band unspecified in the current
 staged data**):
 
 - **This model's single most direct match in the whole eight-model set**: *"kulturelle Evolution"*
-  (cultural evolution) — `https://lp-sachsen.org/resource/lernziel-lerninhalt-126109-1`. This is a
+  (cultural evolution) — `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-126109-1`. This is a
   named Lernziel in Sachsen's real Gymnasium Biologie curriculum data, and it is precisely this
   model's subject matter — not a loose thematic connection like most of this set's other
   citations.
 - *"Zusammenwirken von Mutation, Rekombination, Selektion und Isolation..."* —
-  `-7649-1`/`-7649-2` — grounds the model's biological-inheritance channel specifically.
+  `-7649-1` — grounds the model's biological-inheritance channel specifically.
 - Supplementary: *"Kennen von Methoden und Bedeutung der Verhaltensbiologie"* (methods and
-  significance of behavioral biology) — `-8099-1`/`-7838-1`/`-8099-2` — grounds the
+  significance of behavioral biology) — `-8099-1` — grounds the
   imitation/behavior-observation mechanism generally.
 
 **Gap flagged**: ConceptBase does have real concepts for the general mechanism —

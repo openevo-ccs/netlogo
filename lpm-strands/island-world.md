@@ -147,6 +147,9 @@ Real, citation-grounded — distinct from the OpenEvo/ConceptBase competency ali
   such a simulation (of sustainable vs. unsustainable resource use), making it a candidate
   vehicle for this specific performance expectation, not just an evolution-content model.
 
+Saxony statements below are data prepared by FWU (project MEM), licensed CC BY-SA 4.0.
+Addresses checked against FWU's server on 2026-12-24.
+
 **Germany — Sachsen Gymnasium Biologie** (from `EvoMentor/importers/fwu_sn_fine_grained_candidates.json`;
 coverage status `fine-grained-content-staged-untagged` per
 `deutsche_lp/land/sachsen/lp/records/crosswalk.yaml` — **grade band unspecified in the current
@@ -154,18 +157,18 @@ staged data**):
 
 - *"Zusammenwirken von Mutation, Rekombination, Selektion und Isolation als ausgewählte Faktoren
   der Synthetischen Evolutionstheorie"* —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-7649-1` (also `-7649-2`). This is this
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7649-1`. This is this
   model's single strongest curriculum match of the whole eight-model set: **Isolation** is named
   explicitly alongside mutation and selection as a factor of the Synthetic Theory, and isolation
   is exactly what `Distance-Resource-Areas` and `Size-Resource-Areas` let a student manipulate.
 - *"Kennen von Prinzipien der Evolution von Organismen"* —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-7646-1` (also `-7646-2`).
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7646-1`.
 - Supplementary (same Gymnasium Biologie document, real entries, found via a broader term search
   this pass — not the "evolution"-label filter, but the same staged dataset): *"Parameter und
   Wachstum einer Population"* (parameters and growth of a population) —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-7970-1` (also `-7970-2`) — matches the
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7970-1` — matches the
   model's logistic carrying-capacity mechanic; *"Artbegriff, Populationsbegriff"* (species/
-  population concept) — `-7648-1`/`-7648-2`.
+  population concept) — `-7648-1`.
 
 **Gap flagged**: this strand's central concept — **multilevel selection** — and **founder
 effect** are both named explicitly in the model's own `info_sections` text, but neither exists as

@@ -156,16 +156,19 @@ Real, citation-grounded — distinct from the OpenEvo/ConceptBase competency ali
   underlying selection/group-behavior mechanism, which is real and direct, not a claim that NGSS
   addresses this specific social-science topic.
 
+Saxony statements below are data prepared by FWU (project MEM), licensed CC BY-SA 4.0.
+Addresses checked against FWU's server on 2026-12-24.
+
 **Germany — Sachsen Gymnasium Biologie** (from `EvoMentor/importers/fwu_sn_fine_grained_candidates.json`;
 coverage status `fine-grained-content-staged-untagged` — **grade band unspecified in the current
 staged data**):
 
 - *"Zusammenwirken von Mutation, Rekombination, Selektion und Isolation..."* —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-7649-1` (also `-7649-2`).
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7649-1`.
 - **Directly relevant, per the task's own framing guidance**: *"Übertragen evolutionsbiologischer
   Kenntnisse auf die Stammesentwicklung des Menschen"* (transferring evolutionary-biology
   knowledge to human phylogeny) —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-8134-1` (also `-8134-2`). Used carefully:
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-8134-1`. Used carefully:
   this Lernziel is about human *phylogenetic* history, not directly about the evolution of a
   behavioral strategy like ethnocentrism — the honest connection is that this model's Undergraduate
   band explicitly discusses applying evolutionary reasoning to human social behavior, which is the
@@ -173,10 +176,10 @@ staged data**):
   Lernziel names, not a literal common-descent content match.
 - Supplementary real entries from the same Gymnasium Biologie document, found via a broader term
   search (not the "evolution" label filter): *"Sozialverhalten des Menschen"* (human social
-  behavior) — `https://lp-sachsen.org/resource/lernziel-lerninhalt-7676-1` (also `-7676-2`) — a
+  behavior) — `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7676-1` — a
   direct, strong match for this model's real-world application layer. *"Kennen proximater
   Ursachen des Verhaltens..."* / *"Kennen ultimater Ursachen des Verhaltens"* (proximate/ultimate
-  causes of behavior) — `-7839-1`, `-7845-1` — maps directly onto this strand's Mechanism-vs-
+  causes of behavior) — `-7839-1`, `-7845-1` (both from an older version of the plan, no longer on FWU's server) — maps directly onto this strand's Mechanism-vs-
   Function distinction in the Tinbergen's Questions activity above.
 
 **Gap flagged, and directly relevant here**: exactly as with `evolution-resource-use-social-

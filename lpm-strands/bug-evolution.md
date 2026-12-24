@@ -171,6 +171,9 @@ generic "evolution unit" match):
   dynamics as an ecosystem-scale carrying-capacity question, for the predator-species-choice
   (bird vs. spider) angle specifically.
 
+Saxony statements below are data prepared by FWU (project MEM), licensed CC BY-SA 4.0.
+Addresses checked against FWU's server on 2026-12-24.
+
 **Germany — Sachsen Gymnasium Biologie** (from `EvoMentor/importers/fwu_sn_fine_grained_candidates.json`,
 real FWU MEM SPARQL-sourced Lernziel/Kompetenz entries; coverage status is
 `fine-grained-content-staged-untagged` per `deutsche_lp/land/sachsen/lp/records/crosswalk.yaml` —
@@ -179,12 +182,12 @@ real FWU MEM SPARQL-sourced Lernziel/Kompetenz entries; coverage status is
 - *"Zusammenwirken von Mutation, Rekombination, Selektion und Isolation als ausgewählte Faktoren
   der Synthetischen Evolutionstheorie"* (the interaction of mutation, recombination, selection,
   and isolation as factors of the Synthetic Theory of Evolution) —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-7649-1` (also `-7649-2`). Direct match:
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7649-1`. Direct match:
   mutation and selection are literally this model's two evolutionary mechanisms.
 - *"Kennen von Prinzipien der Evolution von Organismen"* (knowing principles of the evolution of
-  organisms) — `https://lp-sachsen.org/resource/lernziel-lerninhalt-7646-1` (also `-7646-2`).
+  organisms) — `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7646-1`.
 - *"Koevolution"* (coevolution) —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-126030-1` and `-126103-1`. This is a
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-126030-1` and `-126103-1`. This is a
   stronger-than-generic match: the model is explicitly a predator-prey system (beetle speed vs.
   bird/spider predation pressure), i.e. a coevolutionary dynamic, not just single-species
   selection — a framing the current strand text above doesn't yet name explicitly. Worth
@@ -192,7 +195,7 @@ real FWU MEM SPARQL-sourced Lernziel/Kompetenz entries; coverage status is
   also evolved in the model (they don't, currently — a good discussion/extension prompt, and a
   candidate for `netlogo-modeler` if a future revision adds evolving predators).
 - *"Kennen von Belegen für die Evolution"* / *"...der Organismen"* (knowing evidence for
-  evolution) — `-7660-1`/`-7660-2`, `-7854-1`/`-7854-2` — general evidentiary grounding for the
+  evolution) — `-7660-1`, `-7854-1` — general evidentiary grounding for the
   Undergraduate band's real-world-comparison activities (antibiotic/pesticide resistance).
 
 **Gap flagged, not papered over**: this model's core mechanism is predator-driven differential

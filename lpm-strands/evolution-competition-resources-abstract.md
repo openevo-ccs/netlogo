@@ -129,23 +129,26 @@ Real, citation-grounded — distinct from the OpenEvo/ConceptBase competency ali
 - **MS-LS2-1** (LS2.A) — "analyze and interpret data...for the effects of resource availability on
   organisms and populations."
 
+Saxony statements below are data prepared by FWU (project MEM), licensed CC BY-SA 4.0.
+Addresses checked against FWU's server on 2026-12-24.
+
 **Germany — Sachsen Gymnasium Biologie** (from `EvoMentor/importers/fwu_sn_fine_grained_candidates.json`;
 coverage status `fine-grained-content-staged-untagged` — **grade band unspecified in the current
 staged data**):
 
 - *"Zusammenwirken von Mutation, Rekombination, Selektion und Isolation..."* —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-7649-1` (also `-7649-2`).
-- *"Kennen von Prinzipien der Evolution von Organismen"* — `-7646-1`/`-7646-2`.
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7649-1`.
+- *"Kennen von Prinzipien der Evolution von Organismen"* — `-7646-1`.
 - **This model's strongest German match**: *"interspezifische Beziehungen - Konkurrenz, Symbiose,
   Parasitismus, Räuber-Beute-Beziehung"* (interspecific relationships — competition, symbiosis,
   parasitism, **predator-prey relationship**) —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-120088-1` and `-7969-1`. This is a direct
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-120088-1` and `-7969-1`. This is a direct
   citation match to this specific model's own self-description ("predator-prey-dynamics"), found
   via a broader term search this pass (not the "evolution" label filter, but the same staged
   Gymnasium Biologie dataset) — a stronger, more specific match than the general
   evolution-factors entries above.
 - *"Parameter und Wachstum einer Population"* (population growth parameters) —
-  `-7970-1`/`-7970-2` — matches the logistic-growth/carrying-capacity mechanic directly.
+  `-7970-1` — matches the logistic-growth/carrying-capacity mechanic directly.
 
 **Gap flagged**: no ConceptBase concept for "predator-prey dynamics" or "population oscillation"
 specifically exists (main or the pending `extend-bio-core-evolution-mechanisms` branch); the
