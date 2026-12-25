@@ -129,23 +129,25 @@ Real, citation-grounded — distinct from the OpenEvo/ConceptBase competency ali
   solution to mitigate adverse effects of human activity on biodiversity" — this model is directly
   usable as such a simulation for a forestry-sustainability unit, not only an evolution unit.
 
+Saxony statements below are data prepared by FWU (project MEM), licensed CC BY-SA 4.0.
+Addresses checked against FWU's server on 2026-12-24.
+
 **Germany — Sachsen Gymnasium Biologie** (from `EvoMentor/importers/fwu_sn_fine_grained_candidates.json`;
 coverage status `fine-grained-content-staged-untagged` — **grade band unspecified in the current
 staged data**):
 
 - *"Zusammenwirken von Mutation, Rekombination, Selektion und Isolation als ausgewählte Faktoren
-  der Synthetischen Evolutionstheorie"* — `https://lp-sachsen.org/resource/lernziel-lerninhalt-7649-1`
-  (also `-7649-2`) — mutation and selection are the model's two evolutionary mechanisms.
+  der Synthetischen Evolutionstheorie"* — `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7649-1` — mutation and selection are the model's two evolutionary mechanisms.
 - *"Kennen von Prinzipien der Evolution von Organismen"* —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-7646-1` (also `-7646-2`).
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7646-1`.
 - Supplementary real entries from the same Gymnasium Biologie document (found via a broader term
   search this pass, not the "evolution" label filter): *"intraspezifische Beziehungen –
   Konkurrenz"* (intraspecific relationships — competition) —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-120087-1`; *"Konkurrenz"* —
-  `-7561-1`/`-7561-2`, `-7566-1`/`-7566-2` — direct match for the modest-vs-greedy competition
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-120087-1`; *"Konkurrenz"* —
+  `-7561-1`, `-7566-1` — direct match for the modest-vs-greedy competition
   mechanic itself. *"Anwenden der Kenntnisse über die Selbstregulation in Ökosystemen auf
   einwandernde Tier- und Pflanzenarten"* (applying knowledge of ecosystem self-regulation) —
-  `-8011-1`/`-8011-2` — matches the model's logistic regrowth/self-regulation dynamic.
+  `-8011-1` — matches the model's logistic regrowth/self-regulation dynamic.
   *"Ökosystemmanagement"* (ecosystem management) — `-120096-1`, `-125117-1` — direct match for the
   forestry-sustainability framing of the whole model.
 

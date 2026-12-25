@@ -147,24 +147,27 @@ Real, citation-grounded — distinct from the OpenEvo/ConceptBase competency ali
 - **HS-LS2-1** (LS2.A) — carrying capacity / resource-population dynamics, as in the sibling
   resource models.
 
+Saxony statements below are data prepared by FWU (project MEM), licensed CC BY-SA 4.0.
+Addresses checked against FWU's server on 2026-12-24.
+
 **Germany — Sachsen Gymnasium Biologie** (from `EvoMentor/importers/fwu_sn_fine_grained_candidates.json`;
 coverage status `fine-grained-content-staged-untagged` — **grade band unspecified in the current
 staged data**):
 
 - *"Zusammenwirken von Mutation, Rekombination, Selektion und Isolation..."* —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-7649-1` (also `-7649-2`).
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7649-1`.
 - Supplementary real entries from the same Gymnasium Biologie document, found via a broader term
   search (not the "evolution" label filter): *"Kennen von Methoden und Bedeutung der
   Verhaltensbiologie"* (knowing the methods and significance of behavioral biology) —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-8099-1` (also `-7838-1`, `-8099-2`);
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-8099-1`;
   *"Kennen proximater Ursachen des Verhaltens als Folge des Zusammenwirkens von Genen und
   Umweltfaktoren"* (knowing proximate causes of behavior as an interaction of genes and
-  environment) — `-7839-1`; *"Kennen ultimater Ursachen des Verhaltens"* (knowing ultimate causes
-  of behavior) — `-7845-1`. The proximate/ultimate distinction maps directly onto this model's two
+  environment) — `-7839-1` (from an older version of the plan, no longer on FWU's server); *"Kennen ultimater Ursachen des Verhaltens"* (knowing ultimate causes
+  of behavior) — `-7845-1` (from an older version of the plan, no longer on FWU's server). The proximate/ultimate distinction maps directly onto this model's two
   levels of explanation: the proximate mechanism (perception accuracy, punishment type) and the
   ultimate/evolutionary explanation (why altruistic punishment can be favored by selection at all).
   *"Tierstaat als sozialer Verband am Beispiel der Honigbiene"* (the animal state as a social
-  union, using the honeybee as an example) — `-7256-1`/`-7256-2` — a real, if imperfect, analogue
+  union, using the honeybee as an example) — `-7256-1` — a real, if imperfect, analogue
   for this model's cost-sharing, group-benefiting altruistic behavior (eusociality is a much
   stronger form of the same underlying logic).
 

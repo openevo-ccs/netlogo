@@ -136,20 +136,23 @@ Real, citation-grounded — distinct from the OpenEvo/ConceptBase competency ali
   grounded in optimal foraging theory (behavioral ecology) rather than a specific NGSS code; don't
   force one.
 
+Saxony statements below are data prepared by FWU (project MEM), licensed CC BY-SA 4.0.
+Addresses checked against FWU's server on 2026-12-24.
+
 **Germany — Sachsen Gymnasium Biologie** (from `EvoMentor/importers/fwu_sn_fine_grained_candidates.json`;
 coverage status `fine-grained-content-staged-untagged` — **grade band unspecified in the current
 staged data**):
 
 - *"Zusammenwirken von Mutation, Rekombination, Selektion und Isolation..."* —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-7649-1` (also `-7649-2`).
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-7649-1`.
 - **This model's strongest German match**: *"Anwenden der Kenntnisse über den Stoff- und
   Energiewechsel auf die Evolution der Ernährungsweisen"* (applying knowledge of metabolism/energy
   exchange to the evolution of feeding modes) —
-  `https://lp-sachsen.org/resource/lernziel-lerninhalt-8153-1` and `-8153-2`. This is a direct,
+  `https://w3id.org/lehrplan/resource/sn/lernziel-lerninhalt-8153-1`. This is a direct,
   specific match: the model's entire mechanic *is* an energy-accounting function (harvest amount
   minus harvest cost) applied to the evolution of feeding/harvesting behavior — precisely what
   this Lernziel names.
-- *"Kennen von Prinzipien der Evolution von Organismen"* — `-7646-1`/`-7646-2`.
+- *"Kennen von Prinzipien der Evolution von Organismen"* — `-7646-1`.
 
 **Gap flagged**: "diminishing returns," "marginal cost," and "optimal foraging" have no
 ConceptBase concept (main or the pending `extend-bio-core-evolution-mechanisms` branch); the
